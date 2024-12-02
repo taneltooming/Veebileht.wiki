@@ -1,6 +1,6 @@
 Teretulemast Top Notch Toppings wikisse!
 
-Meie veebileht tutvustab sisaldab retsepti Margherita pitsa valmistamiseks ning tutvustab Margheriza pitsa ajalugu.
+Meie veebileht tutvustab sisaldab retsepti Margherita pitsa valmistamiseks ning tutvustab Margherita pitsa ajalugu.
 
 Veebilehe loojateks on Tanel Tooming, Sven-Erik Taru ja Kaur Huko Käämbre.
 
